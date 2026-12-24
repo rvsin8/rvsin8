@@ -1,36 +1,45 @@
 # Ravneet Singh
 
-**Teacher · Independent researcher · Software engineer**  
-I teach ninth graders how to build with AI and investigate where machine learning systems fail.
+**Teacher of AI · Independent researcher in machine learning and discrete mathematics · Software engineer**
 
-Before teaching, I studied neuroscience and worked as a software engineer. My work sits at the intersection of machine learning, discrete mathematics, and reproducible software.
+I teach ninth graders how to build with AI and do independent research in machine learning and discrete math. Before teaching, I studied neuroscience and worked as a software engineer. I care about what happens when systems fail, and how to tell whether a fix really worked. I try to share code that lets someone else check the result, including the parts that didn't work.
 
-I'm interested in what machine learning systems do when something goes wrong, and how to tell whether a fix really worked. I also work on problems in graph theory, mostly triangle packing and covering. I try to share code that lets someone else check the result, including the parts that didn't work.
+![A geometric map of my work: teaching with AI, machine learning reliability, graph theory, reproducible code, and games](./work-map.svg)
 
-## Research
+A visual map of the questions and projects I keep returning to.
 
-**Five exceptional edges in triangle packing and covering** — [Preprint](https://github.com/rvsin8/tuza-five/blob/main/five-exceptions/Five.pdf)  
-December 2026
+## 🎓 Teaching & AI projects
 
-How many edges can break the usual multiplicity rule before an exact transfer stops working? For the restricted graphs in the paper, five are fine and six can break it.
+I help ninth graders turn ideas into working AI projects, with an emphasis on evidence, iteration, and understandable code. In my own projects, I explore how systems behave when their predictions or assumptions break down:
 
-- [Paper](https://github.com/rvsin8/tuza-five/blob/main/five-exceptions/Five.pdf)
+- [FAILURELOOP](https://github.com/rvsin8/failureloop) — a workbench for saving a detector's mistakes and replaying them against the next version. It grew out of my [basketball shot tracker](https://github.com/rvsin8/nba-shot-tracker).
+- [PROSPECT Memory](https://github.com/rvsin8/prospect-memory) — when an agent is working with stale facts, which ones are worth checking together?
+
+## 🔬 Discrete math & research
+
+I work on graph theory, mostly triangle packing and covering, and aim to make the reasoning checkable in code.
+
+- **Five exceptional edges in triangle packing and covering** — a December 2026 preprint. For the restricted graphs in the paper, five exceptional edges are fine; six can break the exact transfer.
+- [Read the paper](https://github.com/rvsin8/tuza-five/blob/main/five-exceptions/Five.pdf)
 - [Code and proof checker](https://github.com/rvsin8/tuza-five)
 
-## Projects
+## 🎮 Games & small experiments
 
-- **[FAILURELOOP](https://github.com/rvsin8/failureloop):** a workbench for saving a detector's mistakes and replaying them against the next version. It grew out of my [basketball shot tracker](https://github.com/rvsin8/nba-shot-tracker).
-- **[PROSPECT Memory](https://github.com/rvsin8/prospect-memory):** when an agent is working with stale facts, which ones are worth checking together?
-- **[Tuza Five](https://github.com/rvsin8/tuza-five):** executable constructions and proof-checking code for triangle packing and covering.
+I make small games alongside research and engineering projects:
 
-## Teaching
+- [Posthop](https://posthop-paper-islands.rvsin8.chatgpt.site/) — race my corgi Chupa to a mailbox.
+- [Aftershock: Cuenca](https://github.com/rvsin8/aftershock-cuenca) — a first-person escape set in Cuenca, Ecuador.
 
-I help ninth graders turn ideas into working AI projects, with an emphasis on evidence, iteration, and understandable code.
+## Engineering background
 
-## Outside of research
+Before teaching, I studied neuroscience and worked as a software engineer. That path continues to shape how I approach research: build something concrete, test it, and make the result understandable to someone else.
 
-I make small games. In [Posthop](https://posthop-paper-islands.rvsin8.chatgpt.site/), you race my corgi Chupa to a mailbox. [Aftershock: Cuenca](https://github.com/rvsin8/aftershock-cuenca) is a first-person escape set in Cuenca, Ecuador.
+## Elsewhere
+
+- [Five exceptional edges in triangle packing and covering](https://github.com/rvsin8/tuza-five) — paper, code, and proof checker
+- [Posthop](https://posthop-paper-islands.rvsin8.chatgpt.site/) — a small game
+- [Aftershock: Cuenca](https://github.com/rvsin8/aftershock-cuenca) — a first-person game
 
 ---
 
-Open to interesting conversations about AI reliability, graph theory, teaching, and the work behind the work.
+I share projects here so other people can inspect the ideas, test them, and see what did not work as well as what did.
