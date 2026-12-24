@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+  <title id="title">Ravneet Singh's work map</title>
+  <desc id="desc">A geometric map of teaching with AI, machine learning reliability, graph theory, reproducible code, and games.</desc>
+  <rect width="900" height="420" fill="#f4f1e8"/>
+  <rect x="18" y="18" width="510" height="238" fill="#f4f1e8" stroke="#20201e" stroke-width="8"/>
+  <rect x="528" y="18" width="354" height="130" fill="#d94a35" stroke="#20201e" stroke-width="8"/>
+  <rect x="528" y="148" width="188" height="108" fill="#f2c84b" stroke="#20201e" stroke-width="8"/>
+  <rect x="716" y="148" width="166" height="108" fill="#e9e5d7" stroke="#20201e" stroke-width="8"/>
+  <rect x="18" y="256" width="238" height="146" fill="#294d83" stroke="#20201e" stroke-width="8"/>
+  <rect x="256" y="256" width="272" height="146" fill="#e9e5d7" stroke="#20201e" stroke-width="8"/>
+  <rect x="528" y="256" width="354" height="146" fill="#f2c84b" stroke="#20201e" stroke-width="8"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#20201e">
+    <text x="48" y="72" font-size="16" font-weight="700" letter-spacing="3">QUESTIONS I WORK ON</text>
+    <text x="48" y="142" font-size="42" font-weight="700">When systems fail,</text>
+    <text x="48" y="190" font-size="42" font-weight="700">what can we learn?</text>
+    <text x="48" y="226" font-size="17">Evidence, experiments, and work others can check.</text>
+    <text x="554" y="64" font-size="17" font-weight="700" letter-spacing="2">AI IN THE CLASSROOM</text>
+    <text x="554" y="105" font-size="29" font-weight="700">Teach by building</text>
+    <text x="548" y="190" font-size="17" font-weight="700" letter-spacing="1">ML RELIABILITY</text>
+    <text x="735" y="190" font-size="16" font-weight="700" letter-spacing="1">GRAPH THEORY</text>
+    <text x="735" y="222" font-size="16">Triangle packing</text>
+    <text x="735" y="242" font-size="16">and covering</text>
+    <text x="44" y="310" font-size="16" fill="#fff" font-weight="700" letter-spacing="2">REPRODUCIBLE CODE</text>
+    <text x="44" y="354" font-size="24" fill="#fff" font-weight="700">Check the result.</text>
+    <text x="280" y="314" font-size="17" font-weight="700" letter-spacing="2">RESEARCH</text>
+    <text x="280" y="354" font-size="24" font-weight="700">Test what changes.</text>
+    <text x="554" y="310" font-size="17" font-weight="700" letter-spacing="2">SMALL GAMES</text>
+    <text x="554" y="354" font-size="29" font-weight="700">Make room to play.</text>
+  </g>
+</svg>
