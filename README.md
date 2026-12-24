@@ -4,18 +4,20 @@
 
 I teach ninth graders how to build with AI and do independent research in machine learning and discrete math. Before teaching, I studied neuroscience and worked as a software engineer. I care about what happens when systems fail, and how to tell whether a fix really worked. I try to share code that lets someone else check the result, including the parts that didn't work.
 
-![A geometric map of my work: teaching with AI, machine learning reliability, graph theory, reproducible code, and games](./work-map.svg)
+<p align="center">
+  <img src="./work-map.svg" alt="A geometric map of my work: teaching with AI, machine learning reliability, graph theory, reproducible code, and games" width="100%">
+</p>
 
-A visual map of the questions and projects I keep returning to.
+<p align="center">A visual map of the questions and projects I keep returning to.</p>
 
-## 🎓 Teaching & AI projects
+## Teaching & AI projects
 
 I help ninth graders turn ideas into working AI projects, with an emphasis on evidence, iteration, and understandable code. In my own projects, I explore how systems behave when their predictions or assumptions break down:
 
 - [FAILURELOOP](https://github.com/rvsin8/failureloop) — a workbench for saving a detector's mistakes and replaying them against the next version. It grew out of my [basketball shot tracker](https://github.com/rvsin8/nba-shot-tracker).
 - [PROSPECT Memory](https://github.com/rvsin8/prospect-memory) — when an agent is working with stale facts, which ones are worth checking together?
 
-## 🔬 Discrete math & research
+## Discrete math & research
 
 I work on graph theory, mostly triangle packing and covering, and aim to make the reasoning checkable in code.
 
@@ -23,7 +25,7 @@ I work on graph theory, mostly triangle packing and covering, and aim to make th
 - [Read the paper](https://github.com/rvsin8/tuza-five/blob/main/five-exceptions/Five.pdf)
 - [Code and proof checker](https://github.com/rvsin8/tuza-five)
 
-## 🎮 Games & small experiments
+## Games & small experiments
 
 I make small games alongside research and engineering projects:
 
