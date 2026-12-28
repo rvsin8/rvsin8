@@ -1,5 +1,3 @@
-# Ravneet Singh
-
 I teach ninth graders to build with AI. Before teaching, I studied neuroscience and worked as a software engineer. I also research machine learning reliability and graph theory, especially triangle packing and covering.
 
 Some things I work on:
