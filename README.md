@@ -1,6 +1,8 @@
 I’m Ravneet Singh, a regular kid from Queens figuring out where life will take him. I studied neuroscience, worked as a software engineer, and now teach ninth graders how to build with artificial intelligence.
 
-Since August 2026, I’ve spent much of my time building. I lost my mother when I was fourteen, and this past August, I nearly lost my father to an aortic dissection. Carrying the weight of those experiences has not always been easy. Building became my escape, but it also became a way to turn my curiosity, emotions and memories into something meaningful.
+I grew up in Queens. My father drove a taxi, and my mother worked at Dunkin’ Donuts. They worked hard to give me opportunities they never had. I lost my mother when I was fourteen, and from then on, it was just my dad and me. In August 2026, I nearly lost him to an aortic dissection.
+
+Since then, I’ve spent much of my time building. Carrying the weight of those experiences has not always been easy. Building became my escape, but it also became a way to turn my curiosity, emotions and memories into something meaningful. Pieces of my parents’ stories live in my projects, from the New York taxi chapter in PAPA to the quiet family moments in Posthop.
 
 Some of my work explores mathematics, machine learning and computational neuroscience. Other projects are much more personal. Two games, in particular, mean a great deal to me:
 
